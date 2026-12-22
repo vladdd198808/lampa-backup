@@ -1,0 +1,669 @@
+{
+  "favorite": {
+    "card": [
+      {
+        "poster_path": "/pZimQVsKjOKGIzH87fBVmuvz012.jpg",
+        "overview": "Шукаючи спокути та скороченого тюремного терміну, молодий каторжник Боде Донован приєднується до програми гасіння пожеж, яка повертає його до рідного містечка в Північній Каліфорнії, де він та інші ув’язнені працюють разом із елітними пожежними, щоб загасити масштабні пожежі по всьому регіону.",
+        "id": 202297,
+        "original_title": "Fire Country",
+        "original_language": "en",
+        "title": "Країна Вогню",
+        "backdrop_path": "/r6jUY6q3ObYOeFFWxM7jemS7IWE.jpg",
+        "popularity": 26.7082,
+        "vote_count": 165,
+        "vote_average": 8.076,
+        "imdb_id": "tt16098700",
+        "original_name": "Fire Country",
+        "name": "Країна Вогню",
+        "first_air_date": "2022-10-07",
+        "origin_country": [
+          "US"
+        ],
+        "status": "Returning Series",
+        "source": "tmdb",
+        "number_of_seasons": 4,
+        "number_of_episodes": 72,
+        "next_episode_to_air": {
+          "id": 7095345,
+          "name": "Серія 18",
+          "overview": "",
+          "vote_average": 0,
+          "vote_count": 0,
+          "air_date": "2026-05-08",
+          "episode_number": 18,
+          "episode_type": "standard",
+          "production_code": "",
+          "runtime": null,
+          "season_number": 4,
+          "show_id": 202297,
+          "still_path": null
+        },
+        "img": "https://image.tmdb.org/t/p/w300//pZimQVsKjOKGIzH87fBVmuvz012.jpg"
+      }
+    ],
+    "like": [],
+    "wath": [],
+    "book": [
+      202297
+    ],
+    "history": [
+      202297
+    ],
+    "look": [],
+    "viewed": [],
+    "scheduled": [],
+    "continued": [],
+    "thrown": []
+  },
+  "online_view": [
+    "744967912",
+    "2132187735",
+    "499796569",
+    "413657450",
+    "1545455387",
+    "766252875",
+    "587056822",
+    "1283952475",
+    "441528422",
+    "2127957977",
+    "402477080",
+    "1323003817",
+    "1246482582",
+    "478998315",
+    "2090488084",
+    "1811959801",
+    "1129697798",
+    "1150129540",
+    "1025634668",
+    "664843929",
+    "2018153626",
+    "2086986627",
+    "854670972",
+    "498638725",
+    "1851948422",
+    "1089709177",
+    "1337324876",
+    "1368344683",
+    "1399364490",
+    "888813648",
+    "272255651",
+    "780822674",
+    "1944712106",
+    "107286754",
+    "2021012113",
+    "814695189",
+    "833648407",
+    "766641654",
+    "699634901",
+    "632628148",
+    "1617816824",
+    "77931902",
+    "1390356872"
+  ],
+  "online_last_balanser": {
+    "1399": "kinoc",
+    "34307": "fxapi",
+    "69158": "zetflixdb",
+    "95350": "kinoc",
+    "202297": "filmix",
+    "208736": "vibix",
+    "225891": "kinoc",
+    "285507": "filmix",
+    "291507": "fxapi",
+    "361743": "videodb",
+    "760774": "flixcdn",
+    "784047": "zetflix",
+    "1368166": "fxapi",
+    "1493123": "leproduction",
+    "1551025": "vibix"
+  },
+  "online_watched_last": {
+    "210386860": {
+      "balanser": "filmix",
+      "balanser_name": "Filmix",
+      "voice_id": 0,
+      "voice_name": "HDRezka",
+      "episode": 3,
+      "season": 4
+    },
+    "279498429": {
+      "balanser": "fxapi",
+      "balanser_name": "Filmix",
+      "voice_id": 0,
+      "voice_name": "MVO [1080, Rus, AlexFilm]",
+      "episode": 8,
+      "season": 3
+    },
+    "1021697104": {
+      "balanser": "kinoc",
+      "balanser_name": "Kinoc",
+      "voice_id": 0,
+      "voice_name": "Неизвестно",
+      "episode": 1,
+      "season": 5
+    },
+    "1101455409": {
+      "balanser": "fxapi",
+      "balanser_name": "Filmix",
+      "voice_id": 0,
+      "voice_name": "ColdFilm",
+      "episode": 1,
+      "season": 1
+    },
+    "1379338401": {
+      "balanser": "vibix",
+      "balanser_name": "Vibix",
+      "voice_id": 0,
+      "voice_name": "HDRezka",
+      "episode": 1,
+      "season": 1
+    },
+    "1537399859": {
+      "balanser": "kinoc",
+      "balanser_name": "Kinoc",
+      "voice_id": 0,
+      "voice_name": "HBO",
+      "episode": 1,
+      "season": 1
+    },
+    "1594865124": {
+      "balanser": "zetflixdb",
+      "balanser_name": "ZetflixDB",
+      "voice_id": 0,
+      "voice_name": "NewStudio",
+      "episode": 10,
+      "season": 3
+    },
+    "1605130144": {
+      "balanser": "fxapi",
+      "balanser_name": "Filmix",
+      "voice_id": 0,
+      "voice_name": "MVO [4K, SDR, ru, HDRezka]"
+    },
+    "2007685302": {
+      "balanser": "flixcdn",
+      "balanser_name": "Flixcdn",
+      "voice_id": 0,
+      "voice_name": "Pazl Voice"
+    }
+  },
+  "torrents_view": [
+    "1011672051",
+    "13973322",
+    "1651822344",
+    "1108625493",
+    "369181395",
+    "1028791178",
+    "1740874136",
+    "1908609848",
+    "1398255557",
+    "816480246",
+    "1553504294",
+    "703498006",
+    "1936303723",
+    "1951979943",
+    "1239315693",
+    "1723314087",
+    "84624380",
+    "713736331",
+    "751067049",
+    "1931675992",
+    "1415643220",
+    "1688403721",
+    "1555691600",
+    "1395638926",
+    "1518136363",
+    "296059357",
+    "441337608",
+    "548202353",
+    "1480245052",
+    "276968501",
+    "1001786566",
+    "1582062052",
+    "692664160",
+    "1934221120",
+    "1532360083",
+    "1897929783",
+    "222360092",
+    "1316643620",
+    "1308265585",
+    "1860662724",
+    "1654422709",
+    "424275085",
+    "1054552876",
+    "1768656297",
+    "334628563",
+    "1014459840",
+    "1972451657",
+    "2110327719",
+    "858076166",
+    "402959569"
+  ],
+  "torrents_filter_data": {
+    "1570488:movie": {
+      "voice": [
+        "Дубляж",
+        "Багатоголосий",
+        "UKR"
+      ],
+      "tracker": [],
+      "season": [],
+      "quality": [
+        "720p",
+        "1080p",
+        "4k"
+      ],
+      "hdr": 2,
+      "dv": 0,
+      "sub": 0,
+      "lang": [
+        "Російська",
+        "Українська"
+      ]
+    },
+    "34307:tv": {
+      "voice": [
+        "Дубляж",
+        "Багатоголосий",
+        "UKR"
+      ],
+      "tracker": [],
+      "season": [],
+      "quality": [
+        "4k"
+      ],
+      "hdr": 1,
+      "dv": 1,
+      "sub": 0,
+      "lang": [
+        "Українська"
+      ]
+    },
+    "278624:tv": {
+      "voice": [
+        "Дубляж",
+        "Багатоголосий",
+        "UKR"
+      ],
+      "tracker": [],
+      "season": [],
+      "quality": [
+        "720p",
+        "1080p",
+        "4k"
+      ],
+      "hdr": 2,
+      "dv": 0,
+      "sub": 0,
+      "lang": [
+        "Російська",
+        "Українська"
+      ]
+    },
+    "1368337:movie": {
+      "voice": [
+        "Дубляж",
+        "Багатоголосий",
+        "LostFilm",
+        "HDrezka",
+        "Jaskier",
+        "TVShows",
+        "Яроцкий",
+        "ViruseProject"
+      ],
+      "tracker": [],
+      "season": [],
+      "quality": [
+        "4k"
+      ],
+      "hdr": 1,
+      "dv": 1,
+      "sub": 0,
+      "lang": [
+        "Українська",
+        "Російська"
+      ]
+    },
+    "1368166:movie": {
+      "voice": [
+        "Дубляж",
+        "Багатоголосий",
+        "UKR"
+      ],
+      "tracker": [],
+      "season": [],
+      "quality": [
+        "720p",
+        "1080p",
+        "4k"
+      ],
+      "hdr": 2,
+      "dv": 0,
+      "sub": 0,
+      "lang": [
+        "Російська",
+        "Українська"
+      ]
+    },
+    "1386315:movie": {
+      "voice": [
+        "Дубляж",
+        "Багатоголосий",
+        "UKR"
+      ],
+      "tracker": [],
+      "season": [],
+      "quality": [
+        "4k"
+      ],
+      "hdr": 2,
+      "dv": 0,
+      "sub": 0,
+      "lang": [
+        "Російська",
+        "Українська"
+      ]
+    },
+    "1813355:movie": {
+      "voice": [
+        "Дубляж",
+        "Багатоголосий"
+      ],
+      "tracker": [],
+      "season": [],
+      "quality": [
+        "4k"
+      ],
+      "hdr": 0,
+      "dv": 0,
+      "sub": 0,
+      "lang": [
+        "Українська",
+        "Російська"
+      ]
+    },
+    "291507:tv": {
+      "voice": [
+        "Дубляж",
+        "Багатоголосий"
+      ],
+      "tracker": [],
+      "season": [],
+      "quality": [
+        "4k"
+      ],
+      "hdr": 0,
+      "dv": 0,
+      "sub": 0,
+      "lang": [
+        "Українська",
+        "Російська"
+      ]
+    },
+    "1290821:movie": {
+      "voice": [
+        "Дубляж",
+        "Багатоголосий"
+      ],
+      "tracker": [],
+      "season": [],
+      "quality": [
+        "4k"
+      ],
+      "hdr": 0,
+      "dv": 0,
+      "sub": 0,
+      "lang": [
+        "Українська",
+        "Російська"
+      ]
+    },
+    "1423191:movie": {
+      "voice": [
+        "Дубляж",
+        "Багатоголосий"
+      ],
+      "tracker": [],
+      "season": [],
+      "quality": [
+        "4k"
+      ],
+      "hdr": 0,
+      "dv": 0,
+      "sub": 0,
+      "lang": [
+        "Українська",
+        "Російська"
+      ]
+    },
+    "124364:tv": {
+      "voice": [
+        "Дубляж",
+        "Багатоголосий"
+      ],
+      "tracker": [],
+      "season": [],
+      "quality": [
+        "4k"
+      ],
+      "hdr": 1,
+      "dv": 0,
+      "sub": 0,
+      "lang": [
+        "Українська",
+        "Російська"
+      ]
+    },
+    "969681:movie": {
+      "voice": [
+        "Дубляж",
+        "Багатоголосий"
+      ],
+      "tracker": [],
+      "season": [],
+      "quality": [
+        "4k"
+      ],
+      "hdr": 1,
+      "dv": 1,
+      "sub": 0,
+      "lang": [
+        "Українська"
+      ]
+    },
+    "1567605:movie": {
+      "voice": [
+        "Дубляж",
+        "Багатоголосий"
+      ],
+      "tracker": [],
+      "season": [],
+      "quality": [
+        "4k"
+      ],
+      "hdr": 0,
+      "dv": 0,
+      "sub": 0,
+      "lang": [
+        "Українська",
+        "Російська"
+      ]
+    },
+    "1399:tv": {
+      "voice": [],
+      "tracker": [],
+      "season": [
+        "1"
+      ],
+      "quality": [
+        "4k"
+      ],
+      "lang": [
+        "Українська"
+      ]
+    },
+    "1757174:movie": {
+      "voice": [],
+      "tracker": [],
+      "season": [],
+      "quality": [
+        "4k"
+      ],
+      "lang": [
+        "Українська"
+      ],
+      "hdr": 1,
+      "dv": 1
+    },
+    "254630:tv": {
+      "voice": [],
+      "tracker": [],
+      "season": [],
+      "quality": [
+        "4k"
+      ],
+      "lang": [
+        "Українська"
+      ]
+    },
+    "1050981:movie": {
+      "voice": [],
+      "tracker": [],
+      "season": [],
+      "quality": [
+        "4k"
+      ],
+      "lang": [
+        "Українська"
+      ]
+    },
+    "1301421:movie": {
+      "voice": [],
+      "tracker": [],
+      "season": [
+        "1"
+      ],
+      "quality": [
+        "4k"
+      ],
+      "lang": [
+        "Українська"
+      ]
+    },
+    "318560:tv": {
+      "voice": [
+        "Дубляж",
+        "Багатоголосий"
+      ],
+      "tracker": [],
+      "season": [],
+      "quality": [],
+      "hdr": 0,
+      "dv": 0,
+      "sub": 0,
+      "lang": [
+        "Українська",
+        "Російська"
+      ]
+    },
+    "1551025:movie": {
+      "voice": [
+        "Дубляж",
+        "Багатоголосий",
+        "UKR"
+      ],
+      "tracker": [],
+      "season": [],
+      "quality": [
+        "4k"
+      ],
+      "hdr": 1,
+      "dv": 1,
+      "sub": 0,
+      "lang": [
+        "Українська"
+      ]
+    },
+    "1543469:movie": {
+      "voice": [],
+      "tracker": [],
+      "season": [],
+      "quality": [
+        "4k"
+      ],
+      "lang": [
+        "Українська"
+      ],
+      "hdr": 1,
+      "dv": 1
+    },
+    "95350:tv": {
+      "voice": [
+        "Дубляж",
+        "Багатоголосий",
+        "Red Head Sound",
+        "Кубик в Кубе",
+        "NewComers",
+        "LostFilm",
+        "HDrezka",
+        "TVShows",
+        "Ultradox",
+        "UKR"
+      ],
+      "tracker": [],
+      "season": [],
+      "quality": [
+        "4k"
+      ],
+      "lang": [
+        "Українська",
+        "Російська"
+      ],
+      "hdr": 1,
+      "dv": 1
+    },
+    "76479:tv": {
+      "voice": [
+        "Дубляж",
+        "Багатоголосий",
+        "LostFilm",
+        "HDrezka",
+        "Jaskier",
+        "TVShows"
+      ],
+      "tracker": [],
+      "season": [],
+      "quality": [
+        "4k"
+      ],
+      "hdr": 1,
+      "dv": 1,
+      "sub": 0,
+      "lang": [
+        "Українська",
+        "Російська"
+      ]
+    },
+    "277439:tv": {
+      "voice": [
+        "Дубляж",
+        "Багатоголосий",
+        "LostFilm",
+        "HDrezka",
+        "TVShows"
+      ],
+      "tracker": [],
+      "season": [],
+      "quality": [
+        "4k"
+      ],
+      "hdr": 1,
+      "dv": 1,
+      "sub": 0,
+      "lang": [
+        "Українська",
+        "Російська"
+      ]
+    }
+  }
+}

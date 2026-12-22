@@ -1,0 +1,432 @@
+{
+  "2615560": {
+    "duration": 11763,
+    "time": 24,
+    "percent": 0,
+    "profile": 0,
+    "updated": 1797350285468
+  },
+  "91567615": {
+    "duration": 2955,
+    "time": 2925,
+    "percent": 99,
+    "profile": 612864,
+    "updated": 1794609507729,
+    "card": "tv_34307",
+    "season": 4,
+    "episode": 2
+  },
+  "104945890": {
+    "duration": 3320,
+    "time": 3269,
+    "percent": 98,
+    "profile": 612864,
+    "updated": 1794613043819,
+    "card": "tv_34307",
+    "season": 4,
+    "episode": 3
+  },
+  "288081120": {
+    "duration": 3368,
+    "time": 3339,
+    "percent": 99,
+    "profile": 612864,
+    "updated": 1794606573378,
+    "card": "tv_34307",
+    "season": 4,
+    "episode": 1
+  },
+  "297151798": {
+    "duration": 3077,
+    "time": 3047,
+    "percent": 99,
+    "profile": 612864,
+    "updated": 1797045760561
+  },
+  "301459395": {
+    "duration": 3409,
+    "time": 3358,
+    "percent": 98,
+    "profile": 612864,
+    "updated": 1794616430922,
+    "card": "tv_34307",
+    "season": 4,
+    "episode": 4
+  },
+  "314586524": {
+    "duration": 0,
+    "time": 0,
+    "percent": 0,
+    "profile": 612864,
+    "updated": 1794512793208
+  },
+  "426234517": {
+    "duration": 3035,
+    "time": 3035,
+    "percent": 100,
+    "profile": 612864,
+    "updated": 1794594659180,
+    "card": "tv_34307",
+    "season": 3,
+    "episode": 10
+  },
+  "493665303": {
+    "duration": 2955,
+    "time": 2927,
+    "percent": 99,
+    "profile": 612864,
+    "updated": 1797117386036
+  },
+  "497972900": {
+    "duration": 3118,
+    "time": 2992,
+    "percent": 96,
+    "profile": 612864,
+    "updated": 1794619431209,
+    "card": "tv_34307",
+    "season": 4,
+    "episode": 5
+  },
+  "512924439": {
+    "duration": 3366,
+    "time": 3366,
+    "percent": 100,
+    "profile": 612864,
+    "updated": 1794593119582,
+    "card": "tv_34307",
+    "season": 3,
+    "episode": 9
+  },
+  "551333504": {
+    "duration": 3246,
+    "time": 886,
+    "percent": 27,
+    "profile": 612864,
+    "updated": 1797375467000
+  },
+  "598529358": {
+    "duration": 0,
+    "time": 0,
+    "percent": 0,
+    "profile": 612864,
+    "updated": 1794786081870
+  },
+  "622748022": {
+    "duration": 3209,
+    "time": 3195,
+    "percent": 100,
+    "profile": 612864,
+    "updated": 1794598169035,
+    "card": "tv_34307",
+    "season": 3,
+    "episode": 11
+  },
+  "661462039": {
+    "duration": 0,
+    "time": 0,
+    "percent": 0,
+    "profile": 612864,
+    "updated": 1794786765292
+  },
+  "669141730": {
+    "duration": 3157,
+    "time": 3015,
+    "percent": 96,
+    "profile": 612864,
+    "updated": 1795506482810
+  },
+  "684399955": {
+    "duration": 0,
+    "time": 0,
+    "percent": 0,
+    "profile": 612864,
+    "updated": 1797114353185
+  },
+  "690178808": {
+    "duration": 3468,
+    "time": 3439,
+    "percent": 99,
+    "profile": 612864,
+    "updated": 1797121139168
+  },
+  "694486405": {
+    "duration": 3392,
+    "time": 3392,
+    "percent": 100,
+    "profile": 612864,
+    "updated": 1797032462533
+  },
+  "709437944": {
+    "duration": 3235,
+    "time": 476,
+    "percent": 15,
+    "profile": 612864,
+    "updated": 1794506467525
+  },
+  "819261527": {
+    "duration": 3391,
+    "time": 3364,
+    "percent": 99,
+    "profile": 612864,
+    "updated": 1794602018293,
+    "card": "tv_34307",
+    "season": 3,
+    "episode": 12
+  },
+  "890999910": {
+    "duration": 3061,
+    "time": 3061,
+    "percent": 100,
+    "profile": 612864,
+    "updated": 1797035526155
+  },
+  "905951449": {
+    "duration": 3117,
+    "time": 199,
+    "percent": 6,
+    "profile": 612864,
+    "updated": 1794494991407
+  },
+  "928255295": {
+    "duration": 2965,
+    "time": 818,
+    "percent": 28,
+    "profile": 612864,
+    "updated": 1797375944929
+  },
+  "947582483": {
+    "duration": 3389,
+    "time": 335,
+    "percent": 10,
+    "profile": 612864,
+    "updated": 1797938341245
+  },
+  "956218305": {
+    "duration": 3245,
+    "time": 2940,
+    "percent": 91,
+    "profile": 612864,
+    "updated": 1797375544753
+  },
+  "987384221": {
+    "duration": 6718,
+    "time": 6357,
+    "percent": 95,
+    "profile": 612864,
+    "updated": 1795578964475
+  },
+  "1087513415": {
+    "duration": 3344,
+    "time": 3344,
+    "percent": 100,
+    "profile": 612864,
+    "updated": 1797039207918
+  },
+  "1102464954": {
+    "duration": 3268,
+    "time": 11,
+    "percent": 0,
+    "profile": 612864,
+    "updated": 1794494970346
+  },
+  "1108600222": {
+    "duration": 6584,
+    "time": 6283,
+    "percent": 95,
+    "profile": 612864,
+    "updated": 1795557868067,
+    "card": "movie_1551025"
+  },
+  "1109063535": {
+    "duration": 0,
+    "time": 0,
+    "percent": 0,
+    "profile": 612864,
+    "updated": 1794785280117
+  },
+  "1138312733": {
+    "duration": 3464,
+    "time": 1675,
+    "percent": 48,
+    "profile": 612864,
+    "updated": 1795520547453
+  },
+  "1193875410": {
+    "duration": 3405,
+    "time": 1063,
+    "percent": 31,
+    "profile": 612864,
+    "updated": 1797375653410
+  },
+  "1284026920": {
+    "duration": 3242,
+    "time": 3207,
+    "percent": 99,
+    "profile": 612864,
+    "updated": 1797042720369
+  },
+  "1298978459": {
+    "duration": 3371,
+    "time": 1,
+    "percent": 0,
+    "profile": 612864,
+    "updated": 1794494957509
+  },
+  "1331769125": {
+    "duration": 0,
+    "time": 0,
+    "percent": 0,
+    "profile": 612864,
+    "updated": 1795496203970,
+    "card": "tv_318560",
+    "season": 1,
+    "episode": 2
+  },
+  "1360315816": {
+    "duration": 6222,
+    "time": 5924,
+    "percent": 95,
+    "profile": 612864,
+    "updated": 1795564475730
+  },
+  "1495491964": {
+    "duration": 3087,
+    "time": 273,
+    "percent": 9,
+    "profile": 612864,
+    "updated": 1794507218400,
+    "card": "tv_34307",
+    "season": 3,
+    "episode": 4
+  },
+  "1508870239": {
+    "duration": 3271,
+    "time": 3239,
+    "percent": 99,
+    "profile": 612864,
+    "updated": 1797124631003
+  },
+  "1557098092": {
+    "duration": 0,
+    "time": 0,
+    "percent": 0,
+    "profile": 612864,
+    "updated": 1794786765303,
+    "card": "tv_1399",
+    "season": 5,
+    "episode": 1
+  },
+  "1605130144": {
+    "duration": 7882,
+    "time": 438,
+    "percent": 6,
+    "profile": 612864,
+    "updated": 1794505489371
+  },
+  "1614054956": {
+    "duration": 0,
+    "time": 0,
+    "percent": 0,
+    "profile": 0
+  },
+  "1619597712": {
+    "duration": 3697,
+    "time": 14,
+    "percent": 0,
+    "profile": 612864,
+    "updated": 1794786794951,
+    "card": "tv_1399",
+    "season": 1,
+    "episode": 1
+  },
+  "1691272785": {
+    "duration": 3583,
+    "time": 27,
+    "percent": 1,
+    "profile": 612864,
+    "updated": 1794499938315
+  },
+  "1692005469": {
+    "duration": 3190,
+    "time": 13,
+    "percent": 0,
+    "profile": 612864,
+    "updated": 1794494924446
+  },
+  "1734997655": {
+    "duration": 0,
+    "time": 0,
+    "percent": 0,
+    "profile": 612864,
+    "updated": 1794510993114
+  },
+  "1818371103": {
+    "duration": 3593,
+    "time": 3510,
+    "percent": 98,
+    "profile": 612864,
+    "updated": 1795502402435,
+    "card": "tv_254630",
+    "season": 1,
+    "episode": 1
+  },
+  "1831197182": {
+    "duration": 3398,
+    "time": 3018,
+    "percent": 89,
+    "profile": 612864,
+    "updated": 1797375587997
+  },
+  "1888518974": {
+    "duration": 3317,
+    "time": 319,
+    "percent": 10,
+    "profile": 612864,
+    "updated": 1794507262086,
+    "card": "tv_34307",
+    "season": 3,
+    "episode": 2
+  },
+  "1894375937": {
+    "duration": 0,
+    "time": 0,
+    "percent": 0,
+    "profile": 612864,
+    "updated": 1794510705943
+  },
+  "1907457963": {
+    "duration": 2613.5330000000026,
+    "time": 1805.693109,
+    "percent": 69,
+    "profile": 612864
+  },
+  "2007685302": {
+    "duration": 6549,
+    "time": 6119,
+    "percent": 93,
+    "profile": 612864,
+    "updated": 1795644771185,
+    "card": "movie_760774"
+  },
+  "2058885313": {
+    "duration": 3458,
+    "time": 722,
+    "percent": 21,
+    "profile": 612864,
+    "updated": 1797375452277
+  },
+  "2085032479": {
+    "duration": 3535,
+    "time": 664,
+    "percent": 19,
+    "profile": 612864,
+    "updated": 1794494437787
+  },
+  "2089808111": {
+    "duration": 6823,
+    "time": 6349,
+    "percent": 93,
+    "profile": 612864,
+    "updated": 1795572309665
+  }
+}

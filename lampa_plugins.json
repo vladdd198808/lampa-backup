@@ -1,0 +1,285 @@
+[
+  {
+    "url": "https://tvigl.github.io/plugins/Flixio.js",
+    "status": 1
+  },
+  {
+    "url": "https://bodya-elven.github.io/different/hide_content.js",
+    "status": 1
+  },
+  {
+    "url": "https://addonslmp.github.io/multiplugin.js",
+    "status": 1
+  },
+  {
+    "url": "https://lampame.github.io/main/bo.js",
+    "name": "🇺🇦 Free Bandera Онлайн",
+    "status": 1,
+    "source": "multiplugin"
+  },
+  {
+    "url": "https://lampame.github.io/main/cw.js",
+    "name": "CommunityWatches",
+    "status": 1
+  },
+  {
+    "url": "https://beta.l-vid.online/on.js",
+    "status": 1
+  },
+  {
+    "url": "https://films.aartzz.pp.ua/l",
+    "name": "UAFilms",
+    "status": 1
+  },
+  {
+    "url": "https://igorek1986.github.io/lampa-plugins/np.js",
+    "name": "NUM Parser | igorek1986",
+    "author": "",
+    "status": 1,
+    "source": "multiplugin"
+  },
+  {
+    "url": "https://cevamnelampaplagin.github.io/plugins/easytorrent2.1.0.5.js",
+    "name": "EasyTorrent UA Mod by Cevamnelampaplagin",
+    "author": "@darkestclouds",
+    "status": 1,
+    "source": "multiplugin",
+    "descr": "https://cevamnelampaplagin.github.io/plugins/easytorrent2.1.0.5.js"
+  },
+  {
+    "url": "https://ko31k.github.io/LMP/plugins/Parsers.js",
+    "name": "Parsers by Ko31k",
+    "author": "",
+    "status": 1,
+    "source": "multiplugin"
+  },
+  {
+    "url": "http://cub.red/plugin/tracks",
+    "name": "Tracks",
+    "author": "",
+    "status": 1,
+    "source": "multiplugin"
+  },
+  {
+    "url": "https://lampame.github.io/main/pubtorr.js",
+    "name": "PubTorr",
+    "author": "",
+    "status": 1,
+    "source": "multiplugin"
+  },
+  {
+    "url": "https://cevamnelampaplagin.github.io/sharewithothers/dopparser.js",
+    "name": "DopParsers від Cevamnelampaplagin",
+    "author": "",
+    "status": 1,
+    "source": "multiplugin"
+  },
+  {
+    "url": "https://tvigl.info/plugins/store/tvigl_store.js",
+    "status": 1,
+    "name": "Плагины Tvigl",
+    "author": "@tvigl"
+  },
+  {
+    "url": "http://fikus-sup4ik.github.io/Lampa-iptv.io/ZORIO",
+    "status": 1
+  },
+  {
+    "url": "https://lampame.github.io/main/sp.js",
+    "status": 1,
+    "name": "Спортивные и киберспортивные трансляции",
+    "author": "@lampame"
+  },
+  {
+    "url": "https://levende.github.io/lampa-plugins/anti-dmca.js",
+    "status": 1,
+    "name": "Anti DMCA — обход блокировок DMCA",
+    "author": "@levende"
+  },
+  {
+    "url": "https://levende.github.io/lampa-plugins/lampac-src-filter.js",
+    "status": 1,
+    "name": "Lampac Source Filter — источник и серии прямо в фильтре",
+    "author": "@levende"
+  },
+  {
+    "url": "https://levende.github.io/lampa-plugins/balancer-sanitizer.js",
+    "status": 1,
+    "name": "Balancer Sanitizer — убрать заблокированное и экранки",
+    "author": "@levende"
+  },
+  {
+    "url": "https://lampame.github.io/main/ttv.js",
+    "status": 1,
+    "name": "TryzubTV — украинское ТВ",
+    "author": "@lampame"
+  },
+  {
+    "url": "https://tvigl.github.io/plugins/collections.js",
+    "status": 1,
+    "name": "Подборки стримингов: Netflix, Prime, Apple TV+, HBO, Hulu, Disney+",
+    "author": "@tvigl"
+  },
+  {
+    "url": "https://tvigl.github.io/plugins/quality.js",
+    "status": 1,
+    "name": "Метки максимального качества на карточках",
+    "author": "@tvigl"
+  },
+  {
+    "url": "https://tvigl.github.io/plugins/logo.js",
+    "status": 1,
+    "name": "Логотипы фильмов вместо названий",
+    "author": "@tvigl"
+  },
+  {
+    "url": "https://tvigl.github.io/plugins/src-filter.js",
+    "status": 1,
+    "name": "Балансеры в фильтре (там, где переводы и сезоны)",
+    "author": "@tvigl"
+  },
+  {
+    "url": "https://tvigl.github.io/plugins/surs_quality.js",
+    "status": 1,
+    "name": "Качество внутри карточек",
+    "author": "@tvigl"
+  },
+  {
+    "url": "https://tvigl.github.io/plugins/new_released.js",
+    "status": 1,
+    "name": "Новые релизы",
+    "author": "@tvigl"
+  },
+  {
+    "url": "https://tvigl.github.io/plugins/streamings.js",
+    "status": 1,
+    "name": "Стриминги на главной",
+    "author": "@tvigl"
+  },
+  {
+    "url": "https://tvigl.github.io/plugins/rating-quality.js",
+    "status": 1,
+    "name": "Качество, рейтинг и год на карточке",
+    "author": "@tvigl"
+  },
+  {
+    "url": "https://tvigl.github.io/plugins/studios.js",
+    "status": 1,
+    "name": "Студии (UA / RU / EN / PL)",
+    "author": "@tvigl"
+  },
+  {
+    "url": "https://tvigl.github.io/plugins/top_bar.js",
+    "status": 1,
+    "name": "Top Bar — смена плеера в шапке",
+    "author": "@tvigl"
+  },
+  {
+    "url": "https://lampame.github.io/main/n.js",
+    "status": 1,
+    "name": "Nightingale — флажок украинской озвучки",
+    "author": "@lampame"
+  },
+  {
+    "url": "https://igorek1986.github.io/lampa-plugins/status.js",
+    "status": 1,
+    "name": "Статус сериалов — метки «В эфире», «Завершён» на карточках",
+    "author": "@igorek1986"
+  },
+  {
+    "url": "https://anclaver.github.io/Lampa/plugins/interfaceStyle.js",
+    "status": 1,
+    "name": "UI Style — улучшения страницы фильма и интерфейса",
+    "author": "@anclaver"
+  },
+  {
+    "url": "https://ko31k.github.io/LMP/plugins/Networks.js",
+    "status": 1,
+    "name": "Networks — кнопки стримингов и студий",
+    "author": "@ko31k"
+  },
+  {
+    "url": "https://tvigl.github.io/plugins/seasons.js",
+    "status": 1,
+    "name": "Сезон и серия на карточках сериалов",
+    "author": "@tvigl"
+  },
+  {
+    "url": "https://cdn.jsdelivr.net/gh/Lamp1ch-chmuk/dorami-Siaivo@main/d.js",
+    "status": 1,
+    "name": "Siaivo Dorama — раздел дорам",
+    "author": "cdn.jsdelivr.net"
+  },
+  {
+    "url": "https://fikus-sup4ik.github.io/lampa-actors/actors.js",
+    "status": 1,
+    "name": "Мои актёры — подписка на актёров и их новые работы",
+    "author": "@fikus-sup4ik"
+  },
+  {
+    "url": "https://kartmansms.github.io/lampa/Shikimori/Shikimori.js",
+    "status": 1,
+    "name": "Shikimori — каталог аниме",
+    "author": "@kartmansms"
+  },
+  {
+    "url": "https://yummyanime.github.io/yummy-lampa-plugin/stable/index.js",
+    "status": 1,
+    "name": "YummyAnime — каталог, расписание и списки аниме",
+    "author": "@yummyanime"
+  },
+  {
+    "url": "https://lampaplugins.github.io/store/pavelpikta/torrserver-settings.js",
+    "status": 1,
+    "name": "TorrServer Settings — настройки TorrServer из Lampa",
+    "author": "@lampaplugins"
+  },
+  {
+    "url": "https://levende.github.io/lampa-plugins/custom-favs.js",
+    "status": 1,
+    "name": "Своё «Избранное»",
+    "author": "@levende"
+  },
+  {
+    "url": "https://tvigl.github.io/plugins/shots.js",
+    "status": 1,
+    "name": "Отключить Shots",
+    "author": "@tvigl"
+  },
+  {
+    "url": "https://hub.alcopa.cc/dl/feed_filter/v1.0.0/plugin.js",
+    "status": 1,
+    "name": "Фильтр ленты — убрать лишнее с главной",
+    "author": "hub.alcopa.cc"
+  },
+  {
+    "url": "https://levende.github.io/lampa-plugins/profiles.js",
+    "status": 1,
+    "name": "Profiles — профили без CUB (оригинал от @levende)",
+    "author": "@levende"
+  },
+  {
+    "url": "https://ne3nayskas.github.io/plugins/radio.js",
+    "status": 1,
+    "name": "Radio — более 50 радиостанций",
+    "author": "@ne3nayskas"
+  },
+  {
+    "url": "https://fikus-sup4ik.github.io/lampa_recap.io/lampa_recap.js",
+    "status": 1,
+    "name": "Lampa Recap — итоги года в кино",
+    "author": "@fikus-sup4ik"
+  },
+  {
+    "url": "https://yarikrazor-star.github.io/lmp/localbackup.js",
+    "status": 1,
+    "name": "Local Backup — бэкап настроек и истории в файл",
+    "author": "@yarikrazor-star"
+  },
+  {
+    "url": "https://nnmdd.github.io/lampa_hotkeys/hotkeys.js",
+    "status": 1,
+    "name": "Гарячі кнопки",
+    "author": "@nnmd"
+  }
+]
